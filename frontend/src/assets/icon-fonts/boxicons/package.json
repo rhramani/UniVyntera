@@ -3,8 +3,8 @@
   "version": "2.1.4",
   "description": "High Quality Web Icons",
   "scripts": {
-    "start": "webpack-dev-server --history-api-fallback --hot --open",
-    "build": "webpack -p ",
+    "start": "node init && webpack-dev-server --history-api-fallback --hot --open",
+    "build": "node init && webpack -p ",
     "optimize-svg": "svgo --config=svgo.config.js -f svg/regular && svgo --config=svgo.config.js -f svg/logos && svgo --config=svgo.config.js -f svg/solid"
   },
   "repository": {
